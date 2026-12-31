@@ -1,3 +1,4 @@
 packages:
   - "./*-template"
   - "./cli"
+trustLockfile: true
